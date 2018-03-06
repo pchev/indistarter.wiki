@@ -1,5 +1,7 @@
 ## Indistarter
 
+Indistarter is a  simple program to configure and run a [INDI server](http://www.indilib.org/) to connect your [astronomical equipment](http://www.indilib.org/devices.html). 
+
 The first time you run indistarter you are presented with an empty screen.  
 You need to complete the initial  [[Configuration]] before you can use the program.
 
