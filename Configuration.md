@@ -2,7 +2,7 @@
 
 The first time you run indistarter you are presented to this screen:
 
-[[https://github.com/pchev/wikiimages/blob/master/indistarter/scr1.png|alt=indistarter]]
+![empty](https://github.com/pchev/wikiimages/raw/master/indistarter/scr1.png)
 
 Click the [[Setup]] menu to make a new profile for your equipment.   
 
@@ -10,11 +10,11 @@ All the options and the driver list are associate to the profile. So it is recom
 
 Then click the **Add driver** button to [select the drivers](Add-drivers) you need.
 
-[[https://github.com/pchev/wikiimages/blob/master/indistarter/scr6.png]]
+![drivers](https://github.com/pchev/wikiimages/raw/master/indistarter/scr6.png)
 
 A right click menu give you the option to rename a driver. This is useful to distinguish two same equipment connected to the same computer.
 
-[[https://github.com/pchev/wikiimages/blob/master/indistarter/scr7.png]]
+![rename](https://github.com/pchev/wikiimages/raw/master/indistarter/scr7.png)
 
 The same right click menu also let you remove a driver from the profile.
 
