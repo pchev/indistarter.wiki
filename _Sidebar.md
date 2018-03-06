@@ -1,5 +1,5 @@
 ### Indistarter   
 [[Home]]    
 [[Configuration]]   
-[[Setup]] menu   
-[[Add-drivers]]   
+[Setup menu](Setup)    
+[Add drivers](Add-drivers)   
