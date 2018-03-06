@@ -1,5 +1,7 @@
 ## Setup
 
+Click the Setup menu to make a new profile for your equipment:
+
 [[https://github.com/pchev/wikiimages/blob/master/indistarter/scr2.png]]
 
 You can fill other options for the indiserver:
