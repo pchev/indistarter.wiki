@@ -2,11 +2,11 @@
 
 Click the Setup menu to make a new profile for your equipment:
 
-![new](https://github.com/pchev/wikiimages/raw/master/indistarter/scr2.png)
+![new](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr2.png)
 
 You can fill other options for the indiserver:
 
-![empty](https://github.com/pchev/wikiimages/raw/master/indistarter/scr3.png)
+![empty](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr3.png)
 
 - Select if you want to start the server with this profile when indistarter is started. This is useful to setup everything automatically on a headless system.
 - Select if you want to keep indistarter window on top of any other. This help to check if the driver are running in case of instabilities.
