@@ -9,7 +9,7 @@ You need to complete the initial  [[Configuration]] before you can use the progr
 
 Click the **Start** button to start the server and the configured drivers.
 
-![start screen](https://github.com/pchev/indistarter.wiki/raw/master/scr9.png)
+![start screen](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr9.png)
 
 The light turn to green when the server and the drivers are started.
 
