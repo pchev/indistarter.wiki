@@ -23,3 +23,15 @@ When done you are ready to start the server.
 The configuration is saved automatically when you quit the program.   
 The files are saved in `~/.config/indistarter/`
 
+Some drivers change their name after connection to the device to include model, serial number or other informations. The program automatically change the driver name in the list after the first connection.
+
+If you have more than one camera that use the same driver, you must process as follow the first time you create the configuration to allow the name to be changed for the right device:
+- connect only one camera to the computer
+- add the driver in indistarter
+- click Start in indistarter to get the modified name
+- click Stop
+- connect the second camera to the computer
+- add the second driver instance
+- click Start
+
+Once every camera name include it's model/serial number and this is saved in the configuration you can start normally with all the camera connected.
