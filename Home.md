@@ -5,6 +5,8 @@ Indistarter is a  simple program to configure and run a [INDI server](http://www
 The first time you run indistarter you are presented with an empty screen.  
 You need to complete the initial  [[Configuration]] before you can use the program.
 
+When ready do the following to start the server:
+
 ![main screen](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr8.png)
 
 Click the **Start** button to start the server and the configured drivers.
