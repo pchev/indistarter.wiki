@@ -21,7 +21,7 @@ You can fill other options for the indiserver:
 - Select if you want to keep indistarter window on top of any other. This help to check if the driver are running in case of instabilities.
 - You can start indiserver on another computer than the one running indistarter. In this case a ssh tunnel is established on port 7624 so you can use this tunnel to connect the applications to the driver.
 
-The MacOS version include it's own INDI server and drivers so there is no need to set the software PATH. Instead you can set the path for the GSC data used by the camera simulator. Download the data from ![gsc](https://sourceforge.net/projects/indistarter/files/GSC/) , extract in you Document folder and set the path here.
+The MacOS version include it's own INDI server and drivers so there is no need to set the software PATH. Instead you can set the path for the GSC data used by the camera simulator. Download the data from [https://sourceforge.net/projects/indistarter/files/GSC/](https://sourceforge.net/projects/indistarter/files/GSC/) , extract in you Document folder and set the path here.
 
 ![empty](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr3-mac.png)
 
