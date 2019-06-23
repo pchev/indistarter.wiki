@@ -3,7 +3,7 @@
 Indistarter is a  simple program to configure and run a [INDI server](http://www.indilib.org/) to connect your [astronomical equipment](http://www.indilib.org/devices.html). 
 
 ### Installation
-You can download pre-compiled binary for Linux and macOS from https://sourceforge.net/projects/indistarter/
+You can download pre-compiled binary for Linux and macOS from https://sourceforge.net/projects/indistarter/files/
 
 Or on Debian or Ubuntu you can add the Skychart apt repository https://www.ap-i.net/skychart/en/documentation/installation_on_linux_debian , then install with "apt install indistarter".
 
