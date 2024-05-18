@@ -44,7 +44,7 @@ Click **Custom driver** if you need to include a driver not present in the list.
 
 ![drivers](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr8.png)
 
-A right click menu give you the option to rename a driver. This is useful to distinguish two same equipment connected to the same computer.
+A right click menu give you the option to rename a driver. This is useful to distinguish two same equipment connected to the same computer, or to use a different configuration. Note that after renaming it start with the default driver configuration.
 
 ![rename](https://raw.githubusercontent.com/wiki/pchev/indistarter/scr7.png)
 
